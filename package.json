@@ -5,11 +5,9 @@
   "homepage": "https://d-4costa.github.io/to-do-list",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
     "react": "^18.2.0",
